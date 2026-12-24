@@ -11,21 +11,36 @@
 - `cmake` >= 3.10
 - `libeigen3-dev` >= 3.3
 
+## 目录结构
+
+```text
+quadrotor-control/
+├── CMakeLists.txt                # CMake 统一构建配置（产物全部进 build/）
+├── ROADMAP.md                    # 冻结版个人时间表与每周打卡清单
+├── README.md                     # 仓库说明
+├── exercises/                    # 基础手敲练习（按周/天归档）
+│   └── week1/
+│       ├── day1_vec3/            # Day 1：C++ 类与 Vec3 运算符重载
+│       │   ├── vec3.h
+│       │   ├── test_vec3.cpp
+│       │   └── demo.cpp
+│       └── day2_rotation/        # Day 2：旋转矩阵性质与 Eigen 入门
+│           ├── rot_demo.cpp
+│           └── eigen_demo.cpp
+└── src/                          # 主线工程代码（后续四旋翼 C++ 仿真放这里）
+    └── eigen_check.cpp
+```
+
 ## 编译与运行
 
 ```bash
 cmake -S . -B build
 cmake --build build -j
+
+# 运行示例
+./build/test_vec3
+./build/vec3_demo
+./build/rot_demo
+./build/eigen_demo
 ./build/eigen_check
-```
-
-## 目录结构
-
-```text
-quadrotor-control/
-├── CMakeLists.txt      # CMake 构建配置（已开启 compile_commands.json）
-├── ROADMAP.md          # 冻结版个人时间表与每周打卡清单
-├── README.md           # 仓库说明
-└── src/
-    └── eigen_check.cpp # CMake + Eigen 环境验证程序
 ```

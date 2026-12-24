@@ -8,8 +8,6 @@ cmake-build-*/
 *.a
 *.so
 *.out
-/demo
-/test_vec3
 
 # Python
 __pycache__/
