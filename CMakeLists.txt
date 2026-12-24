@@ -18,7 +18,8 @@ target_link_libraries(eigen_check PRIVATE Eigen3::Eigen)
 add_executable(test_vec3 exercises/week1/day1_vec3/test_vec3.cpp)
 add_executable(vec3_demo exercises/week1/day1_vec3/demo.cpp)
 
-# 第 1 周 Day 2：旋转矩阵与 Eigen
-add_executable(rot_demo exercises/week1/day2_rotation/rot_demo.cpp)
-add_executable(eigen_demo exercises/week1/day2_rotation/eigen_demo.cpp)
+# 第 1 周 Day 2：旋转矩阵、Eigen 与四旋翼动力分配
+add_executable(rot_demo exercises/week1/day2/rot_demo.cpp)
+add_executable(eigen_demo exercises/week1/day2/eigen_demo.cpp)
 target_link_libraries(eigen_demo PRIVATE Eigen3::Eigen)
+add_executable(quad_mix exercises/week1/day2/quad_mix.cpp)

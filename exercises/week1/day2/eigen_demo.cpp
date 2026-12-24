@@ -4,7 +4,7 @@ using namespace std;
 using namespace Eigen;
 
 int main() {
-    Vector3d v(1, 0, 0);
+    Vector3d v(1, 1, 0);
     Matrix3d R;
     R << 0, -1, 0,
          1,  0, 0,

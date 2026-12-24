@@ -24,9 +24,10 @@ quadrotor-control/
 │       │   ├── vec3.h
 │       │   ├── test_vec3.cpp
 │       │   └── demo.cpp
-│       └── day2_rotation/        # Day 2：旋转矩阵性质与 Eigen 入门
+│       └── day2/                 # Day 2：旋转矩阵、Eigen 与四旋翼动力分配
 │           ├── rot_demo.cpp
-│           └── eigen_demo.cpp
+│           ├── eigen_demo.cpp
+│           └── quad_mix.cpp
 └── src/                          # 主线工程代码（后续四旋翼 C++ 仿真放这里）
     └── eigen_check.cpp
 ```
@@ -42,5 +43,6 @@ cmake --build build -j
 ./build/vec3_demo
 ./build/rot_demo
 ./build/eigen_demo
+./build/quad_mix
 ./build/eigen_check
 ```
