@@ -74,7 +74,7 @@
 ## 前 4 周逐周清单（每天 2 小时版）
 
 ### 第 1 周：工具链 + 摸底
-- [ ] Ubuntu 20.04 装 VS Code、git、cmake、libeigen3-dev；建 GitHub 仓库 `quadrotor-control`。
+- [x] Ubuntu 20.04 装 VS Code、git、cmake、libeigen3-dev；建 GitHub 仓库 `quadrotor-control`。
 - [ ] C++ 复习：类与封装、引用/指针、vector，每天一个小练习手敲。
 - [ ] 用 30 分钟列出要问实验室的问题清单（真机/动捕/代码包/场地/安全），找机会问掉。
 - [ ] ~~LeetCode 第 1–5 题（C++）。~~（已废止：前 4 周暂停刷题，见文末修订）
