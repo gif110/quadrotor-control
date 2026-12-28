@@ -24,10 +24,17 @@ quadrotor-control/
 │       │   ├── vec3.h
 │       │   ├── test_vec3.cpp
 │       │   └── demo.cpp
-│       └── day2/                 # Day 2：旋转矩阵、Eigen 与四旋翼动力分配
-│           ├── rot_demo.cpp
-│           ├── eigen_demo.cpp
-│           └── quad_mix.cpp
+│       ├── day2/                 # Day 2：旋转矩阵、Eigen 与四旋翼动力分配
+│       │   ├── rot_demo.cpp
+│       │   ├── eigen_demo.cpp
+│       │   └── quad_mix.cpp
+│       └── day4/                 # Day 4：三区动力学、定深 PID、横滚 PD、倾斜推力
+│           ├── three_zone_1d.cpp
+│           ├── three_zone_gain_schedule.cpp
+│           ├── three_zone_skeleton.cpp
+│           ├── depth_pid.cpp
+│           ├── roll_pd.cpp
+│           └── tilt_thrust.cpp
 └── src/                          # 主线工程代码（后续四旋翼 C++ 仿真放这里）
     └── eigen_check.cpp
 ```
